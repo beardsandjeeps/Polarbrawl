@@ -1,0 +1,27 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #101018;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+#gameCanvas {
+  display: block;
+  background: #181820;
+  width: 100vw;
+  height: 100vh;
+}
+#hud {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+#upgradeBtn {
+  background: limegreen;
+  border: none;
+  padding: 6px 12px;
+  margin-top: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
