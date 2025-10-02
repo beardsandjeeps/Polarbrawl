@@ -1,12 +1,4 @@
 self.addEventListener('install', e => {
-  e.waitUntil(
-    caches.open('polar-brawl').then(c => {
-      return c.addAll(['./','./index.html','./style.css','./game.js']);
-    })
-  );
+  e.waitUntil(caches.open('polar-brawl-thumbstick').then(c => c.addAll(['./','./index.html','./style.css','./game.js','./manifest.webmanifest'])));
 });
-self.addEventListener('fetch', e => {
-  e.respondWith(
-    caches.match(e.request).then(r => r || fetch(e.request))
-  );
-});
+self.addEventListener('fetch', e => { e.respondWith(caches.match(e.request).then(r => r || fetch(e.request))); });

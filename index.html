@@ -2,20 +2,36 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
   <title>Polar Brawl</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <canvas id="gameCanvas"></canvas>
-  <div id="hud">
-    <span id="hp"></span><br>
-    <span id="coins"></span><br>
-    <span id="level"></span><br>
-    <span id="weapon"></span><br>
-    <button id="upgradeBtn">Upgrade</button>
+
+  <div id="hud" class="card">
+    <div class="row">
+      <span id="hp">HP: 0/0</span>
+      <span id="coins">Coins: 0</span>
+      <span id="level">Level: 1</span>
+      <span id="weapon">Weapon L1</span>
+    </div>
+    <div class="row">
+      <button id="upgradeBtn" class="btn">Upgrade</button>
+      <button id="pauseBtn" class="btn secondary">Pause</button>
+      <button id="soundBtn" class="btn secondary">🔊</button>
+    </div>
   </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="panel">
+      <h1 id="title">Polar Brawl</h1>
+      <p id="subtitle">Left thumb = move. Tap right side to attack. Defeat waves, earn coins, upgrade.</p>
+      <button id="startBtn" class="btn big">Start</button>
+    </div>
+  </div>
+
   <script src="game.js"></script>
 </body>
 </html>
